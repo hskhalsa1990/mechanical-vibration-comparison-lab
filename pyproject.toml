@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mechanical-vibration-comparison-lab"
+version = "4.1.0"
+description = "Educational SI-unit mechanical vibration analysis, rotordynamics, FEM, diagnostics, 3D visualization, and interactive browser lab."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "pillow>=9.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+vib-lab = "vibration_cli:main"
+
+[tool.setuptools]
+py-modules = ["_utils","balancing","continuous","dashboard_export","diagnostics","fem","identification","mdof","nonlinear","order_tracking","reporting","run_demo","sdof","signals","vibration_cli","vibration_lab","visualization_3d"]
+
